@@ -35,7 +35,7 @@ I design and ship complete products: web apps, mobile apps, and offline-first Wi
 |---|---|---|---|
 | 🚦 [**SIARA**](https://github.com/mi2odev/my-apps#-siara--road-safety-platform) | Web + mobile + API | Road-safety platform: accident reports, danger-zone heatmaps, ML risk scoring, police module | React · React Native · Node.js · PostgreSQL/PostGIS · Python ML |
 | 💼 [**Portfolio**](https://mohamedmehdi-zitouni.netlify.app) | Web · live | Eight portfolio designs in one app, with a live switcher and FR / EN / AR (RTL) toggle | React · TypeScript · Vite · Tailwind |
-| ⚖️ [**Weighpoint**](https://github.com/mi2odev/my-apps#-weighpoint) | Mobile | Weight-loss tracker: weigh-ins, habits, trend charts, projections, backups | Expo · React Native · TypeScript |
+| ⚖️ [**Weighpoint**](https://github.com/mi2odev/my-apps#%EF%B8%8F-weighpoint) | Mobile | Weight-loss tracker: weigh-ins, habits, trend charts, projections, backups | Expo · React Native · TypeScript |
 | 💳 [**Subscription Watch**](https://github.com/mi2odev/my-apps#-subscription-watch) | Mobile | Tracks subscriptions and free trials and reminds you before each charge | Expo · React Native · TypeScript |
 | 🃏 [**E-Card**](https://github.com/mi2odev/my-apps#-e-card) | Mobile game | Two-player bluffing card game: pass & play, or two phones over local Wi-Fi | Expo · React Native · Reanimated |
 | 🧸 [**Creche Manager**](https://github.com/mi2odev/my-apps#-creche-manager) | Windows desktop | Children, attendance, monthly fees, staff and expenses | C# · .NET · SQLite |
