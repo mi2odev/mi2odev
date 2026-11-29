@@ -15,10 +15,13 @@ I design and ship complete products: web apps, mobile apps, and offline-first Wi
 
 ## About me
 
-- 🖥️ **Business software:** offline Windows apps for gyms, gaming cafés, crèches and tutoring centers. Point of sale, memberships, sessions, payments and reports, with no server or internet needed.
-- 📱 **Mobile:** local-first React Native / Expo apps and multiplayer games.
-- 🌐 **Web:** React + TypeScript interfaces, multilingual by default (**French · English · Arabic with full RTL**).
-- 🤝 **Open to** frontend roles, freelance projects and custom software for businesses.
+Hi, I'm Mehdi. I build web apps, mobile apps and Windows software.
+
+Most of my work is for small businesses like gyms, gaming cafés, crèches and tutoring centers. My apps work offline, so they keep running even when the internet doesn't. In my free time I make mobile games, like E-Card.
+
+I speak French, English and Arabic, and my apps usually do too.
+
+I'm open to frontend jobs and freelance work. If you need an app for your business, you can reach me through my portfolio.
 
 ## 🆕 Latest releases
 
