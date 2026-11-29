@@ -24,10 +24,11 @@ I design and ship complete products: web apps, mobile apps, and offline-first Wi
 
 | App | What it does | Download |
 |---|---|---|
+| 🃏 **E-Card 1.0.0** | Two-player bluffing card game (Emperor · Citizen · Slave) with wagers. Pass & play on one phone, or two phones over Wi-Fi or a hotspot | [**⬇️ Android APK**](https://github.com/mi2odev/e-card-download) |
 | 🏋️ **Gym App 1.1.2** | White-label gym management: members, subscriptions, barcode/QR/RFID check-in in under 100 ms, cash register, classes, shop and WhatsApp reminders | [**⬇️ Windows installer**](https://github.com/mi2odev/my-apps/releases/tag/gym-v1.1.2) |
 | 🎮 **mi2o Gaming Center 1.0.0** | Gaming-café POS: timed sessions for consoles, PCs and VR, counter sales, credit, expenses and profit reports | [**⬇️ Windows installer**](https://github.com/mi2odev/my-apps/releases/tag/gaming-v1.0.0) |
 
-<sub>Both run fully offline on Windows 10/11 and come with a free trial. Contact me for a license key.</sub>
+<sub>E-Card is free. The Windows apps run fully offline on Windows 10/11 and come with a free trial. Contact me for a license key.</sub>
 
 ## 🚀 Featured work
 
@@ -37,7 +38,7 @@ I design and ship complete products: web apps, mobile apps, and offline-first Wi
 | 💼 [**Portfolio**](https://mohamedmehdi-zitouni.netlify.app) | Web · live | Eight portfolio designs in one app, with a live switcher and FR / EN / AR (RTL) toggle | React · TypeScript · Vite · Tailwind |
 | ⚖️ [**Weighpoint**](https://github.com/mi2odev/my-apps#%EF%B8%8F-weighpoint) | Mobile | Weight-loss tracker: weigh-ins, habits, trend charts, projections, backups | Expo · React Native · TypeScript |
 | 💳 [**Subscription Watch**](https://github.com/mi2odev/my-apps#-subscription-watch) | Mobile | Tracks subscriptions and free trials and reminds you before each charge | Expo · React Native · TypeScript |
-| 🃏 [**E-Card**](https://github.com/mi2odev/my-apps#-e-card) | Mobile game | Two-player bluffing card game: pass & play, or two phones over local Wi-Fi | Expo · React Native · Reanimated |
+| 🃏 [**E-Card**](https://github.com/mi2odev/e-card-download) | Mobile game · download | Two-player bluffing card game with wagers: pass & play, or two phones over Wi-Fi or a hotspot, no internet needed | Expo · React Native · Reanimated |
 | 🧸 [**Creche Manager**](https://github.com/mi2odev/my-apps#-creche-manager) | Windows desktop | Children, attendance, monthly fees, staff and expenses | C# · .NET · SQLite |
 
 **Also built:** Centre de soutien (tutoring-center desktop app) · Hotel Booking (multilingual, RTL) · The Last Signal (sci-fi story site with 3D globe) · One Piece & JoJo personality quizzes · Imposter (party game) · Student Management System. Details for all of them are in **[my-apps](https://github.com/mi2odev/my-apps)**.
