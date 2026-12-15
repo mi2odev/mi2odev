@@ -21,6 +21,9 @@ I'm open to frontend roles and freelance work. The easiest way to reach me is th
 | App | | |
 |---|---|---|
 | **E-Card** 1.0.0 | Two-player bluffing card game with wagers. Play on one phone, or on two over Wi-Fi or a hotspot. Free. | [Android](https://github.com/mi2odev/e-card-download) |
+| **Imposter** 1.0.0 | Pass-the-phone party word game: everyone gets the secret word except the Imposter. 3 to 10 players. Free. | [Android](https://github.com/mi2odev/imposter-download) |
+| **Weighpoint** 1.0.0 | Private weight-loss tracker: daily weigh-ins, habits, trend charts and goal projections. Free. | [Android](https://github.com/mi2odev/weighpoint-download) |
+| **Subscription Watch** 1.0.0 | Tracks subscriptions and free trials and reminds you before each charge. Free. | [Android](https://github.com/mi2odev/subscription-watch-download) |
 | **Gym App** 1.1.2 | Gym management: members, subscriptions, barcode, QR and RFID check-in, cash register, classes, shop and WhatsApp reminders. | [Windows](https://github.com/mi2odev/my-apps/releases/tag/gym-v1.1.2) |
 | **mi2o Gaming Center** 1.0.0 | Point of sale for gaming cafés: timed sessions for consoles, PCs and VR, counter sales, credit and profit reports. | [Windows](https://github.com/mi2odev/my-apps/releases/tag/gaming-v1.0.0) |
 | **Librairie App** 1.0.0 | Point of sale for bookshops and stationery shops: barcode checkout, stock, customer credit, invoices and back-to-school lists. | [Windows](https://github.com/mi2odev/my-apps/releases/tag/librairie-v1.0.0) |
@@ -33,8 +36,6 @@ I'm open to frontend roles and freelance work. The easiest way to reach me is th
 
 - [**SIARA**](https://github.com/mi2odev/my-apps#-siara--road-safety-platform): road-safety platform with accident reports, danger-zone heatmaps, ML risk scoring and a police module. React, React Native, Node.js, PostGIS, Python.
 - [**Portfolio**](https://mohamedmehdi-zitouni.netlify.app): eight portfolio designs in one site, switchable live, in French, English and Arabic. React, TypeScript, Tailwind.
-- [**Weighpoint**](https://github.com/mi2odev/my-apps#%EF%B8%8F-weighpoint): weight-loss tracker with weigh-ins, habits, trend charts and projections. Expo, React Native.
-- [**Subscription Watch**](https://github.com/mi2odev/my-apps#-subscription-watch): tracks subscriptions and free trials and reminds you before each charge. Expo, React Native.
 
 More in [my-apps](https://github.com/mi2odev/my-apps), including a tutoring-center app, a hotel booking site and a few games. Most of my source code is private for client reasons, but I can show demos on request.
 
