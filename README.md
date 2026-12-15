@@ -25,9 +25,9 @@ I'm open to frontend roles and freelance work. The easiest way to reach me is th
 | **Weighpoint** 1.0.0 | Private weight-loss tracker: daily weigh-ins, habits, trend charts and goal projections. Free. | [Android](https://github.com/mi2odev/weighpoint-download) |
 | **Subscription Watch** 1.0.0 | Tracks subscriptions and free trials and reminds you before each charge. Free. | [Android](https://github.com/mi2odev/subscription-watch-download) |
 | **Gym App** 1.1.2 | Gym management: members, subscriptions, barcode, QR and RFID check-in, cash register, classes, shop and WhatsApp reminders. | [Windows](https://github.com/mi2odev/my-apps/releases/tag/gym-v1.1.2) |
-| **mi2o Gaming Center** 1.0.0 | Point of sale for gaming cafés: timed sessions for consoles, PCs and VR, counter sales, credit and profit reports. | [Windows](https://github.com/mi2odev/my-apps/releases/tag/gaming-v1.0.0) |
+| **Checkpoint** 1.1.0 | Point of sale for gaming cafés: timed sessions for consoles, PCs and VR, counter sales, credit and profit reports. | [Windows](https://github.com/mi2odev/my-apps/releases/tag/checkpoint-v1.1.0) |
 | **Librairie App** 1.0.0 | Point of sale for bookshops and stationery shops: barcode checkout, stock, customer credit, invoices and back-to-school lists. | [Windows](https://github.com/mi2odev/my-apps/releases/tag/librairie-v1.0.0) |
-| **Creche Manager** 1.0.0 | Crèche management: children and families, daily attendance, monthly fees, payments, staff and expenses. | [Windows](https://github.com/mi2odev/my-apps/releases/tag/creche-v1.0.0) |
+| **Ourson** 1.1.0 | Crèche management: children and families, daily attendance, monthly fees, payments, staff and expenses. | [Windows](https://github.com/mi2odev/my-apps/releases/tag/ourson-v1.1.0) |
 | **Wathaiq** 2.2.0 | For public-writer offices: official letters and sworn statements in Arabic and French, clients and income, synced between two PCs. | [Windows](https://github.com/mi2odev/my-apps/releases/tag/wathaiq-v2.2.0) |
 
 <sub>The Windows apps run offline on Windows 10 and 11 and include a free trial. Contact me for a license.</sub>
